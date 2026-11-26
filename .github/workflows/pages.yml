@@ -24,8 +24,9 @@ jobs:
           mv filmcraft-web-0.20.1 site
           touch site/.nojekyll
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+          include-hidden-files: true
       - id: deployment
         uses: actions/deploy-pages@v4
